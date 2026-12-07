@@ -1,4 +1,5 @@
 # Energy monitor: backend and dashboard
+<img width="1280" height="655" alt="Screenshot 2026-12-07 142615" src="https://github.com/user-attachments/assets/95171ff5-59df-4d11-9bab-268e8322f778" />
 
 Node.js + Express + SQLite (built in), with a Chart.js dashboard. Needs Node 22.13 or newer.
 
