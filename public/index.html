@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Socket energy monitor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Socket energy monitor</h1><nav id="tabs" aria-label="Sockets"></nav></header>
+<main>
+  <section class="live">
+    <p class="now"><span id="watts">-</span> <small>watts right now</small></p>
+    <dl>
+      <div><dt>Used today</dt><dd id="kwh">-</dd></div>
+      <div><dt>Cost today</dt><dd id="cost">-</dd></div>
+      <div><dt>Voltage</dt><dd id="voltage">-</dd></div>
+      <div><dt>Current</dt><dd id="amps">-</dd></div>
+      <div><dt>Frequency</dt><dd id="freq">-</dd></div>
+      <div><dt>Power factor</dt><dd id="pf">-</dd></div>
+    </dl>
+  </section>
+  <section><h2>Power over the last few minutes</h2><div class="chart"><canvas id="power-chart"></canvas></div></section>
+  <section><h2>Energy used per day</h2><div class="chart"><canvas id="daily-chart"></canvas></div></section>
+</main>
+<script src="/vendor/chart.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

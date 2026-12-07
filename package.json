@@ -1,0 +1,15 @@
+{
+  "name": "energy-monitor",
+  "version": "1.0.0",
+  "description": "Backend and dashboard for the wall socket energy monitor",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file=.env src/server.js",
+    "fake-esp32": "node --env-file=.env scripts/fake-esp32.js"
+  },
+  "dependencies": {
+    "chart.js": "^4.4.7",
+    "express": "^4.21.2"
+  }
+}
